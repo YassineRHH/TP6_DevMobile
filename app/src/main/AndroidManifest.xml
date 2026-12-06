@@ -12,6 +12,12 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.TP6_DevMobile">
         <activity
+            android:name=".DetailProduit"
+            android:exported="false" />
+        <activity
+            android:name=".listeProduit"
+            android:exported="false" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
@@ -22,4 +28,4 @@
         </activity>
     </application>
 
-</manifest>
+</manifest>tv
